@@ -12,6 +12,14 @@ Tengo instalado Windows 10 20H2, tengo un procesador AMD Ryzen 5 3400G, 16GB de 
 
 # Conclusiones
 
-En definitiva este reto consta de la previa preparación de tu computador para poder permitir Virtualizar Sistemas Operativos, en mi caso tengo una [Board ASUS AMD](https://www.youtube.com/watch?v=0ZDNOP08SEY)
+En definitiva este reto consta de la previa preparación de tu computador para poder permitir Virtualizar Sistemas Operativos, en mi caso tengo una [Board ASUS AMD](https://www.youtube.com/watch?v=0ZDNOP08SEY), se debe tener instalado Oracle Virtual VM Box, y virtualizar ambos sistemas operativos en la herramienta. 
+
+# Bibliografía
+
+> Clases de Garantizar la Operatividad del Sistema  - Juliver Gil
+> [Cómo ACTIVAR la VIRTUALIZACIÓN en AMD Ryzen ASUS (2020) ](https://www.youtube.com/watch?v=0ZDNOP08SEY)
+> [Link de Instalación Windows 7](https://reparaciondecomputadoras.online/blog/windows-7-iso/)
+> [Link de Instalación Windows 10](https://www.microsoft.com/es-es/software-download/windows10)
+> 
 
 
