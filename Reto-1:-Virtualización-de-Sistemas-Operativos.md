@@ -17,11 +17,17 @@ En definitiva este reto consta de la previa preparación de tu computador para p
 # Bibliografía
 
 > Clases de Garantizar la Operatividad del Sistema  - Juliver Gil
-<br>
+
+***
+
 > [Cómo ACTIVAR la VIRTUALIZACIÓN en AMD Ryzen ASUS (2020) ](https://www.youtube.com/watch?v=0ZDNOP08SEY)
-<br>
+
+***
+
 > [Link de Instalación Windows 7](https://reparaciondecomputadoras.online/blog/windows-7-iso/)
-<br>
+
+***
+
 > [Link de Instalación Windows 10](https://www.microsoft.com/es-es/software-download/windows10)
 
 
