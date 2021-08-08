@@ -12,7 +12,7 @@ Debemos instalar tanto Wireshark y XAMPP en una de las dos maquinas virtuales, y
 
 El primer paso es tener instalado los aplicativos, abrir XAMPP e iniciar el Servidor Apache, desde la otra computadora conectarse desde el navegador a la dirección IP y el puerto 80, en mi caso desde el Windows 7, me conecto al Windows 10, con 192.168.1.10:80, obtendremos este resultado: 
 
-[Wireshark](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/blob/master/Wireshark_VM.png)
+![WShark](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/blob/master/Wireshark_VM.png?raw=true)
 
 El segundo paso es conectarnos al servidor de FileZilla, y lograr hacer una transferencia de archivo, como observamos en esta imagen: 
 
