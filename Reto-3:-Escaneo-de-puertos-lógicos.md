@@ -16,7 +16,7 @@ Zenmap es una herramienta gratuita que podemos utilizar para escanear los puerto
 
 La instalación de Zenmap en un sistema operativo Windows es de las más sencillas del caso, puesto que solo debemos dar Siguiente varias veces para llegar al final del proceso de instalación. Una vez el aplicativo se encuentre instalado, podremos abrirlo y seleccionar un objetivo al que analizar. El primer paso es analizar el 'localhost' desde el sistema operativo anfitrión. Este es el resultado:
 
-[Zenmap Anfitrion](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/blob/master/Zenmap_Anfitrion.png)
+[Zenmap Anfitrion](https://raw.githubusercontent.com/Offztinger/Bitacora_Garantizar_PJIC/master/Zenmap_Anfitrion.png)
 
 Siguiente paso, instalar Zenmap en ambas maquinas virtuales, y poner como objetivo la otra maquina virtual, es decir, si nos encontramos en el Windows 7 debemos apuntar al Windows 10, y viceversa. Luego escanear, con ello obtenemos este resultado:
 
