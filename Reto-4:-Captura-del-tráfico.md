@@ -18,6 +18,10 @@ El segundo paso es conectarnos al servidor de FileZilla, y lograr hacer una tran
 
 ![FileZilla_VM](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/blob/master/Filezilla_VM.png)
 
+Por ultimo debemos evidenciar trafico en internet, en mi caso coloque una cacnión de YouTube y capture el trafico HTTP, como observamos en la imagen: 
+
+![Internet](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/blob/master/Wireshark_Internet.png)
+
 # Conclusiones
 
 Un reto que nos evidencia como funciona las conexiones y el tráfico en la red, todo muy basico dentro de una red local y bastante controlado. Sin embargo muy nutritivo para el desarrollo de nuestras aptitudes. 
