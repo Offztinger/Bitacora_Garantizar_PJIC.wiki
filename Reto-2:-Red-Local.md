@@ -21,9 +21,6 @@ Gracias a Windows tenemos acceso a una herramienta llamada _Panel de Control_ en
 
 Nuestra travesía comienza siguiendo estos pasos:
 
-![IPv4_Win_10](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/blob/master/Windows_10_IPV4.png)
-![IPv4_Win_7](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/blob/master/Windows_7_IPV4.png)
-
 1. Acceder al panel de control
 2. Click en 'redes e internet'
 3. Click en 'centro de redes y recursos compartidos'
@@ -33,6 +30,11 @@ Nuestra travesía comienza siguiendo estos pasos:
 7. Click en 'Protocolo IPv4'
 
 Una vez allí, debemos asignar las dirección IP de la maquina virtual en cuestión, las IP que utilizo son '192.168.1.10' y '192.168.1.10' esto para Windows 10 y Windows 7 respectivamente. 
+
+**Debemos obtener un resultado así:**
+
+![IPv4_Win_10](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/blob/master/Windows_10_IPV4.png)
+![IPv4_Win_7](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/blob/master/Windows_7_IPV4.png)
 
 Luego debemos deshabilitar el Firewall de Windows, esto lo conseguimos siguiendo estos pasos:
 
