@@ -2,9 +2,9 @@
 
 Avanzamos en los retos, y seguimos adquiriendo información, en este caso utilizamos 3 aplicativos:
 
-1. Wireshark: Capturar el tráfico
-2. XAMPP: Alojar servidores locales
-3. FileZilla: Cliente FTP
+> 1. Wireshark: Capturar el tráfico
+> 2. XAMPP: Alojar servidores locales
+> 3. FileZilla: Cliente FTP
 
 Debemos instalar tanto Wireshark y XAMPP en una de las dos maquinas virtuales, y FileZilla en la maquina contraria. Esto para poder capturar el tráfico.
 
