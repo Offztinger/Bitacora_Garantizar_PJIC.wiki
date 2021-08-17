@@ -6,3 +6,4 @@
 * [Desafío 2: Red Local (LAN)](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/wiki/Reto-2:-Red-Local)
 * [Desafío 3: Escaneo de puertos lógicos](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/wiki/Reto-3:-Escaneo-de-puertos-l%C3%B3gicos)
 * [Desafío 4: Captura del tráfico](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/wiki/Reto-4:-Captura-del-tr%C3%A1fico)
+* [Desafío 5: Configuración del firewall]()
