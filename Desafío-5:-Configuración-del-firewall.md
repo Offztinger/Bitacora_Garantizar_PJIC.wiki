@@ -24,10 +24,9 @@ Sigue aprender como configurar el Firewall de Windows para bloquear una direcci�
 
 
 Como podemos observar la regla ya fue creada correctamente
+
 ![Facebook_Block_Rule](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/blob/master/Facebook_Block_Rule.png)
 Y en la siguiente evidencia podemos observar el antes y el después del ping para www.facebook.com, que antes de la regla funcionaba y después de ella no, es decir, cumplimos nuestro cometido.
-
-***
 
 ![Facebook_Ping](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/blob/master/Ping_Facebook.png)
 
