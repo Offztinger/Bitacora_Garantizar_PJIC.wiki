@@ -40,8 +40,6 @@ Ahora vamos a hacer un desarrollo con acceso a internet, finalizamos el tema de 
 
 Este desafio nos enseña al manejo de conexiones entrantes, esto incluye desde el manejo de perfiles, la creación del rango de la red, y como conectarse desde otro equipo en la red local y monitorear el trafico, es sumamente funcional para trabajar nuestras habilidades para el manejo de VPN y redes.
 
-# Bibliografía
-
 # Bibliografía 
 
 > Clases de Garantizar la Operatividad del Sistema  - Juliver Gil
