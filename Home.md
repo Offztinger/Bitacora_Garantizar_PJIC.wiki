@@ -7,4 +7,4 @@
 * [Desafío 3: Escaneo de puertos lógicos](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/wiki/Reto-3:-Escaneo-de-puertos-l%C3%B3gicos)
 * [Desafío 4: Captura del tráfico](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/wiki/Reto-4:-Captura-del-tr%C3%A1fico)
 * [Desafío 5: Configuración del firewall](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/wiki/Reto-5:-Configuraci%C3%B3n-del-firewall)
-* [Desafío 6: VPN ]()
+* [Desafío 6: VPN ](https://github.com/Offztinger/Bitacora_Garantizar_PJIC/wiki/Reto-6:-VPN)
